@@ -1,0 +1,432 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Фитнесс Трекер</string>
+
+    <!-- Навигация -->
+    <string name="nav_habits">Привычки</string>
+    <string name="nav_report">Отчёт</string>
+    <string name="nav_insights">Инсайты</string>
+    <string name="nav_workout">Тренировка</string>
+    <string name="nav_coach">ИИ-тренер</string>
+    <string name="nav_nutrition">Питание</string>
+    <string name="nav_profile_tab">Профиль</string>
+
+    <!-- Инсайты -->
+    <string name="insights_screen_title">Инсайты</string>
+    <string name="insights_empty_title">Пока мало данных</string>
+    <string name="insights_empty_body">Продолжайте вести дневник ещё 14 дней — тогда мы сможем искать закономерности между самочувствием, симптомами и лекарствами.</string>
+    <string name="insights_chart_wellbeing_title">Самочувствие за 30 дней</string>
+    <string name="insights_chart_symptoms_title">Частота симптомов по неделям</string>
+    <string name="insights_chart_no_data">Нет данных за период</string>
+    <string name="insights_confidence_label">Уверенность</string>
+    <string name="insights_pattern_label">Паттерн</string>
+
+    <!-- Верхняя панель -->
+    <string name="brand_name">Фитнесс Трекер</string>
+    <string name="cd_notifications">Уведомления</string>
+    <string name="cd_avatar">Профиль</string>
+    <string name="cd_back">Назад</string>
+    <string name="cd_logout">Выйти</string>
+    <string name="cd_main_logout">Выйти из аккаунта</string>
+    <string name="main_logout_title">Выйти?</string>
+    <string name="main_logout_message">Вы уверены, что хотите выйти?</string>
+    <string name="main_logout_confirm">Выйти</string>
+    <string name="main_logout_cancel">Отмена</string>
+
+    <!-- Авторизация и онбординг -->
+    <string name="auth_splash_tagline">Тренируйся умнее. Становись сильнее.</string>
+    <string name="auth_tab_sign_in">Вход</string>
+    <string name="auth_tab_sign_up">Регистрация</string>
+    <string name="auth_email">Электронная почта</string>
+    <string name="auth_password">Пароль</string>
+    <string name="auth_forgot_password">Забыли пароль?</string>
+    <string name="auth_sign_in">Войти</string>
+    <string name="auth_or"> или </string>
+    <string name="auth_continue_guest">Продолжить как гость</string>
+    <string name="auth_full_name">Имя</string>
+    <string name="auth_confirm_password">Повторите пароль</string>
+    <string name="auth_create_account">Создать аккаунт</string>
+    <string name="auth_invalid_credentials">Неверная почта или пароль</string>
+    <string name="auth_name_required">Укажите имя</string>
+    <string name="auth_email_invalid">Введите корректную почту</string>
+    <string name="auth_email_taken">Этот адрес уже зарегистрирован. Войдите или укажите другую почту.</string>
+    <string name="auth_password_min">Не меньше 6 символов</string>
+    <string name="auth_password_mismatch">Пароли не совпадают</string>
+    <string name="forgot_title">Восстановление пароля</string>
+    <string name="forgot_subtitle">Введите почту — мы пришлём ссылку для сброса.</string>
+    <string name="forgot_send_link">Отправить ссылку</string>
+    <string name="forgot_snackbar_sent">Ссылка «отправлена» (без реальной почты) ✓</string>
+    <string name="onboard_skip">Пропустить</string>
+    <string name="onboard_next">Далее</string>
+    <string name="onboard_get_started">Начать</string>
+    <string name="onboard_p1_title">Каждое повторение на учёте</string>
+    <string name="onboard_p1_subtitle">Записывай тренировки и смотри, как растёт сила.</string>
+    <string name="onboard_p2_title">Коучинг на базе ИИ</string>
+    <string name="onboard_p2_subtitle">Получай умные подсказки, персонально для тебя.</string>
+    <string name="onboard_p3_title">Питание под нагрузку</string>
+    <string name="onboard_p3_subtitle">Считай КБЖУ и идеи для рациона каждый день.</string>
+
+    <!-- Привычки (экран) -->
+    <string name="habits_screen_title">Привычки</string>
+    <string name="habits_add_cd">Добавить привычку</string>
+    <string name="habits_chip_best_streak">🔥 Рекорд: %1$d дн.</string>
+    <string name="habits_chip_today">✅ Сегодня: %1$d/%2$d</string>
+    <string name="habits_chip_week">📅 Неделя: %1$d%%</string>
+    <string name="habits_overall_consistency">Общая стабильность</string>
+    <string name="habits_mark_done">Отметить сегодня</string>
+    <string name="habits_completed_today">Сегодня выполнено ✓</string>
+    <string name="habits_streak_badge">🔥 %1$d дн.</string>
+    <string name="habits_stat_current_streak">Текущая серия</string>
+    <string name="habits_stat_longest">Лучшая серия</string>
+    <string name="habits_stat_month">Этот месяц</string>
+    <string name="habits_days_value">%1$d дн.</string>
+    <string name="habits_new_habit">Новая привычка</string>
+    <string name="habits_edit_habit">Изменить привычку</string>
+    <string name="habits_habit_name_label">Название *</string>
+    <string name="habits_habit_name_hint">Напр.: читать 30 мин, без сахара, сон до 23:00</string>
+    <string name="habits_choose_icon">Иконка</string>
+    <string name="habits_accent_color">Акцентный цвет</string>
+    <string name="habits_create">Создать</string>
+    <string name="habits_save_changes">Сохранить</string>
+    <string name="habits_snackbar_created">Привычка создана 🎯</string>
+    <string name="habits_saved">Изменения сохранены</string>
+    <string name="habits_no_habits">Пока нет привычек</string>
+    <string name="habits_no_habits_sub">Стройте режим шаг за шагом</string>
+    <string name="habits_add_first">Добавить первую</string>
+    <string name="habits_delete_title">Удалить привычку?</string>
+    <string name="habits_delete_message">Весь прогресс будет удалён.</string>
+    <string name="habits_delete_confirm">Удалить</string>
+    <string name="habits_cancel">Отмена</string>
+    <string name="habits_edit">Изменить</string>
+    <string name="habits_delete">Удалить</string>
+    <string name="habits_milestone_title">Супер! Серия %1$d дней!</string>
+    <string name="habits_updated_snackbar">Привычка обновлена ✓</string>
+
+    <!-- Стабильность -->
+    <string name="consistency_title">Показатель стабильности</string>
+    <string name="consistency_percent">73%</string>
+    <string name="consistency_percent_format">%1$d%%</string>
+    <string name="consistency_empty_subtitle">Начните с первого дня!</string>
+    <string name="consistency_neutral_subtitle">Отмечайте привычки выше</string>
+    <string name="consistency_keep_going">Так держать!</string>
+    <string name="consistency_vs_week">↑ +5% к прошлой неделе</string>
+
+    <!-- Отчёт -->
+    <string name="report_screen_title">Отчёт</string>
+    <string name="report_period_week">Неделя</string>
+    <string name="report_period_month">Месяц</string>
+    <string name="report_period_year">Год</string>
+    <string name="report_section_habits">Привычки</string>
+    <string name="report_habit_completion">Выполнение за период</string>
+    <string name="report_habit_chart">Прогресс по дням</string>
+    <string name="report_section_nutrition">Питание</string>
+    <string name="report_calories_chart">Калории</string>
+    <string name="report_macro_balance">Баланс БЖУ (за период)</string>
+    <string name="report_weight_dynamics">Динамика веса</string>
+    <string name="report_weight_empty">Нет записей веса. Укажите вес в профиле — точки появятся при изменениях.</string>
+    <string name="report_weight_current">Текущий вес в профиле: %1$.1f кг</string>
+    <string name="report_section_workouts">Тренировки</string>
+    <string name="report_workout_count">Тренировок: %1$d</string>
+    <string name="report_workout_minutes">Всего минут: %1$d</string>
+    <string name="report_workout_exercise_chart">Прогресс по упражнению</string>
+    <string name="report_chart_y_axis_kg">кг</string>
+    <string name="report_chart_y_axis_reps">повт.</string>
+    <string name="report_exercise_pick_cd">Выбрать упражнение для графика</string>
+    <string name="report_exercise_chart_caption_weight_day">По дням: максимальный вес рабочего подхода (кг). Точки только в дни тренировок с этим упражнением.</string>
+    <string name="report_exercise_chart_caption_weight_year">По месяцам: лучший вес (кг) за месяц. Точки только за месяцы, когда было это упражнение.</string>
+    <string name="report_exercise_chart_caption_reps_day">По дням: максимум повторов в одном подходе. Точки только в дни тренировок с этим упражнением.</string>
+    <string name="report_exercise_chart_caption_reps_year">По месяцам: лучший результат по повторам за месяц. Точки только за месяцы с этим упражнением.</string>
+    <string name="report_no_exercise_chart">Нет завершённых упражнений за выбранный период</string>
+    <string name="report_exercise_progress">Лучшие подходы за период</string>
+    <string name="report_no_exercises">Нет завершённых подходов в выбранном периоде</string>
+    <string name="report_section_photos">Фото прогресса</string>
+    <string name="report_photos_empty">Добавьте фото через кнопку +</string>
+    <string name="report_fab_add_photo">Добавить фото прогресса</string>
+    <string name="report_add_photo_title">Новое фото</string>
+    <string name="report_add_photo_camera">Камера</string>
+    <string name="report_add_photo_gallery">Галерея</string>
+    <string name="report_gallery_grid">Сетка</string>
+    <string name="report_gallery_list">Список</string>
+    <string name="report_photo_delete_title">Удалить фото?</string>
+    <string name="report_photo_delete_confirm">Удалить</string>
+    <string name="report_photo_import_error">Не удалось сохранить фото</string>
+    <string name="report_macro_legend">Б %1$.0f г · У %2$.0f г · Ж %3$.0f г</string>
+
+    <!-- Тело (модель / справочник) -->
+    <string name="body_muscle_focus">Фокус на мышцы</string>
+    <string name="body_front">Спереди</string>
+    <string name="body_back">Сзади</string>
+    <string name="cd_body_silhouette">Силуэт тела</string>
+    <string name="body_view_exercises_format">%1$s — Упражнения →</string>
+    <string name="muscle_group_chest">Грудь</string>
+    <string name="muscle_group_back">Спина</string>
+    <string name="muscle_group_legs">Ноги</string>
+    <string name="muscle_group_arms">Руки</string>
+    <string name="muscle_chest">Грудь</string>
+    <string name="muscle_shoulders">Плечи</string>
+    <string name="muscle_arms">Руки</string>
+    <string name="muscle_abs">Пресс</string>
+    <string name="muscle_legs">Ноги</string>
+    <string name="muscle_upper_back">Верх спины</string>
+    <string name="muscle_rear_delts">Задние дельты</string>
+    <string name="muscle_lower_back">Поясница</string>
+
+    <!-- Дневник тренировки -->
+    <string name="workout_today_label">Тренировка сегодня</string>
+    <string name="workout_subtitle_push">Толкающий день — грудь и плечи</string>
+    <string name="workout_volume_chip">Объём: 4 320 кг</string>
+    <string name="workout_pr_chip">🏆 Рекорд: жим лёжа</string>
+    <string name="workout_volume_format">Объём: %1$d кг</string>
+    <string name="workout_empty_title">Пока нет тренировок</string>
+    <string name="workout_empty_subtitle">Нажмите «Записать тренировку», чтобы добавить первую сессию</string>
+    <string name="workout_log_button">Записать тренировку</string>
+    <string name="exercise_bench_press">Жим лёжа</string>
+    <string name="exercise_overhead_press">Жим стоя</string>
+    <string name="exercise_incline_db">Жим гантелей на наклонной</string>
+    <string name="exercise_lateral_raises">Разведения в стороны</string>
+    <string name="exercise_line_format">%1$s %2$s — %3$d × %4$d @ %5$d кг</string>
+    <string name="checkbox_checked">☑</string>
+    <string name="checkbox_unchecked">☐</string>
+
+    <!-- ИИ -->
+    <string name="ai_insight_title">Совет ИИ-тренера</string>
+    <string name="ai_ask_coach">Спросить ИИ-тренера →</string>
+    <string name="ai_insight_1">На следующей тренировке добавьте к приседанию +5 кг для прогрессии.</string>
+    <string name="ai_insight_2">Попробуйте заменить жим на горизонтальной скамье на гантели — симметрия может вырасти примерно на 12%.</string>
+    <string name="insight_confidence">%1$d%% совпадение</string>
+    <string name="ai_insight_empty">Запишите хотя бы одну тренировку, чтобы открыть подсказки ИИ</string>
+    <string name="ai_insight_get_started">Начать →</string>
+
+    <!-- КБЖУ -->
+    <string name="macros_today_label">КБЖУ сегодня</string>
+    <string name="macro_protein">Белки</string>
+    <string name="macro_carbs">Углеводы</string>
+    <string name="macro_fats">Жиры</string>
+    <string name="macro_grams_format">%1$d г / %2$d г</string>
+
+    <!-- Блюдо -->
+    <string name="meal_of_day">🪄 Блюдо дня</string>
+    <string name="meal_ai_generated">Сгенерировано ИИ</string>
+    <string name="meal_name_bowl">Миска «Курица с рисом»</string>
+    <string name="meal_macro_p">Б: 52 г</string>
+    <string name="meal_macro_c">У: 68 г</string>
+    <string name="meal_macro_f">Ж: 12 г</string>
+    <string name="meal_kcal">580 ккал</string>
+    <string name="meal_view_recipe">Рецепт →</string>
+    <string name="meal_plan_empty">Плана питания пока нет. Добавьте первый приём пищи — появятся идеи от ИИ.</string>
+
+    <!-- Экраны -->
+    <string name="screen_body_section">Отчёт</string>
+    <string name="screen_body_subtitle">Статистика привычек, питания, тренировок и фото прогресса</string>
+    <string name="screen_workout_section">Дневник тренировок</string>
+    <string name="screen_workout_subtitle">Прогресс и личные рекорды</string>
+    <string name="screen_coach_section">Анализ ИИ</string>
+    <string name="screen_coach_subtitle">Умные советы от ИИ-тренера</string>
+    <string name="screen_nutrition_section">Питание и рацион</string>
+    <string name="screen_nutrition_subtitle">КБЖУ и блюда от ИИ</string>
+    <string name="screen_nutrition_subtitle_new">КБЖУ и дневник питания</string>
+
+    <!-- Питание: дневник -->
+    <string name="nutrition_today_chip">Сегодня</string>
+    <string name="nutrition_date_chip_today">Сегодня</string>
+    <string name="nutrition_date_chip_yesterday">Вчер.</string>
+    <string name="nutrition_kcal_suffix">ккал</string>
+    <string name="nutrition_kcal_short">ккал</string>
+    <string name="nutrition_add_food_button">+ Добавить еду</string>
+    <string name="nutrition_add_food_title">Добавить еду</string>
+    <string name="nutrition_cd_close">Закрыть</string>
+    <string name="nutrition_meal_breakfast">Завтрак</string>
+    <string name="nutrition_meal_lunch">Обед</string>
+    <string name="nutrition_meal_dinner">Ужин</string>
+    <string name="nutrition_meal_snack">Перекус</string>
+    <string name="nutrition_quick_add">Быстрое добавление</string>
+    <string name="nutrition_preset_chicken">Курица 100г</string>
+    <string name="nutrition_preset_rice">Рис 100г</string>
+    <string name="nutrition_preset_egg">Яйцо</string>
+    <string name="nutrition_preset_oats">Овсянка 100г</string>
+    <string name="nutrition_preset_tuna">Тунец 100г</string>
+    <string name="nutrition_preset_banana">Банан</string>
+    <string name="nutrition_per_100g">На 100 г</string>
+    <string name="nutrition_per_portion">На порцию</string>
+    <string name="nutrition_food_name">Название еды *</string>
+    <string name="nutrition_portion_g">Размер порции (г)</string>
+    <string name="nutrition_protein_g">Белки (г)</string>
+    <string name="nutrition_carbs_g">Углеводы (г)</string>
+    <string name="nutrition_fats_g">Жиры (г)</string>
+    <string name="nutrition_calories_preview">Калории: %1$d ккал</string>
+    <string name="nutrition_add_to_diary">В дневник</string>
+    <string name="nutrition_error_name">Введите название</string>
+    <string name="nutrition_error_macros">Проверьте КБЖУ (неотрицательные числа)</string>
+    <string name="nutrition_section_breakfast">🌅 ЗАВТРАК</string>
+    <string name="nutrition_section_lunch">☀️ ОБЕД</string>
+    <string name="nutrition_section_dinner">🌙 УЖИН</string>
+    <string name="nutrition_section_snack">🍎 ПЕРЕКУС</string>
+    <string name="nutrition_empty_meals">Сегодня ничего не записано</string>
+    <string name="nutrition_breakdown_title">Сегодня: детали</string>
+    <string name="nutrition_daily_targets_title">Ваши цели на день</string>
+    <string name="nutrition_target_info_format">На основе профиля (%1$s, %2$s, %3$s)</string>
+    <string name="nutrition_target_calories">Калории</string>
+    <string name="nutrition_recalculate">Пересчитать</string>
+    <string name="nutrition_macro_targets_updated">Цели КБЖУ обновлены ✓</string>
+
+    <!-- КБЖУ: строка Б/У/Ж в списке и превью -->
+    <string name="nutrition_macro_row">Б: %1$dг  У: %2$dг  Ж: %3$dг</string>
+    <string name="nutrition_macro_row_float">Б: %1$sг  У: %2$sг  Ж: %3$sг</string>
+
+    <!-- Опрос после регистрации -->
+    <string name="survey_back">Назад</string>
+    <string name="survey_skip">Пропустить</string>
+    <string name="survey_continue">Далее</string>
+    <string name="survey_finish">Готово</string>
+    <string name="survey_gender_title">Ваш пол?</string>
+    <string name="survey_gender_subtitle">Так мы лучше персонализируем план тренировок</string>
+    <string name="survey_gender_male">Мужской</string>
+    <string name="survey_gender_female">Женский</string>
+    <string name="survey_age_title">Сколько вам лет?</string>
+    <string name="survey_height_title">Ваш рост?</string>
+    <string name="survey_unit_cm">См</string>
+    <string name="survey_unit_ft">Футы</string>
+    <string name="survey_cm_suffix">см</string>
+    <string name="survey_feet">Футы</string>
+    <string name="survey_inches">Дюймы</string>
+    <string name="survey_weight_title">Ваш текущий вес?</string>
+    <string name="survey_unit_kg">Кг</string>
+    <string name="survey_unit_lbs">Фунты</string>
+    <string name="survey_kg_suffix">кг</string>
+    <string name="survey_lbs_suffix">фунт</string>
+    <string name="survey_goal_title">Главная цель?</string>
+    <string name="survey_goal_subtitle">Подстроим ИИ-тренера под неё</string>
+    <string name="survey_goal_lose">Похудеть</string>
+    <string name="survey_goal_lose_sub">Сжечь жир, выносливость</string>
+    <string name="survey_goal_build">Набрать мышцы</string>
+    <string name="survey_goal_build_sub">Сила и масса</string>
+    <string name="survey_goal_stay">Быть в форме</string>
+    <string name="survey_goal_stay_sub">Поддерживать и чувствовать себя отлично</string>
+
+    <!-- Профиль -->
+    <string name="profile_guest">Гость</string>
+    <string name="profile_edit">Редактировать профиль</string>
+    <string name="profile_edit_title">Редактирование</string>
+    <string name="profile_save">Сохранить</string>
+    <string name="profile_updated_snackbar">Профиль обновлён ✓</string>
+    <string name="profile_stat_years">лет</string>
+    <string name="profile_stat_cm">см</string>
+    <string name="profile_stat_kg">кг</string>
+    <string name="profile_bmi_title">Индекс массы тела (ИМТ)</string>
+    <string name="profile_bmi_incomplete">Заполните рост и вес в профиле, чтобы увидеть ИМТ</string>
+    <string name="profile_bmi_info_title">Что такое ИМТ?</string>
+    <string name="profile_bmi_info_body">ИМТ — соотношение веса к росту. Это ориентир, а не диагноз. Обратитесь к врачу для точной оценки здоровья.</string>
+    <string name="profile_personal_title">Личные данные</string>
+    <string name="profile_label_gender">Пол</string>
+    <string name="profile_label_age">Возраст</string>
+    <string name="profile_label_height">Рост</string>
+    <string name="profile_label_weight">Вес</string>
+    <string name="profile_goal_section_title">Моя цель</string>
+    <string name="profile_change_goal">Сменить цель</string>
+    <string name="profile_logout_button">Выйти</string>
+    <string name="profile_logout_title">Выход</string>
+    <string name="profile_logout_message">Выйти из аккаунта?</string>
+    <string name="profile_logout_confirm">Выйти</string>
+    <string name="profile_logout_cancel">Отмена</string>
+    <string name="profile_edit_height_cm">Рост (см)</string>
+    <string name="profile_edit_weight_kg">Вес (кг)</string>
+    <string name="ok">ОК</string>
+
+    <string name="bmi_label_under">Недостаток</string>
+    <string name="bmi_label_normal">Норма</string>
+    <string name="bmi_label_over">Избыток</string>
+    <string name="bmi_label_obese">Ожирение</string>
+    <string name="bmi_cat_under">Недостаточный вес</string>
+    <string name="bmi_cat_normal">Норма</string>
+    <string name="bmi_cat_over">Избыточный вес</string>
+    <string name="bmi_cat_obese">Ожирение</string>
+    <string name="bmi_advice_under">Подумайте о большем калораже и силовых тренировках</string>
+    <string name="bmi_advice_normal">Отлично! Продолжайте здоровый образ жизни</string>
+    <string name="bmi_advice_over">Кардио и умеренный дефицит калорий дадут лучший результат</string>
+    <string name="bmi_advice_obese">Проконсультируйтесь с врачом, начните с лёгкого кардио каждый день</string>
+
+    <!-- Лог тренировок -->
+    <string name="workout_default_name">Утренняя тренировка</string>
+    <string name="workout_screen_title">Тренировка</string>
+    <string name="workout_finish">Завершить</string>
+    <string name="workout_add_exercise">Добавить упражнение</string>
+    <string name="workout_add_set">+ Добавить подход</string>
+    <string name="workout_remove_exercise">Удалить упражнение</string>
+    <string name="workout_col_set">Подх.</string>
+    <string name="workout_col_previous">Было</string>
+    <string name="workout_col_kg">Кг</string>
+    <string name="workout_col_reps">Повт.</string>
+    <string name="workout_previous_empty">—</string>
+    <string name="workout_cancel_title">Отменить тренировку?</string>
+    <string name="workout_cancel_message">Прогресс не сохранится.</string>
+    <string name="workout_cancel_confirm">Отменить</string>
+    <string name="workout_rest_title">Отдых</string>
+    <string name="workout_rest_minus">−15с</string>
+    <string name="workout_rest_plus">+15с</string>
+    <string name="workout_rest_skip">Пропустить</string>
+    <string name="workout_rest_complete_snack">Отдых окончен! Следующий подход 💪</string>
+    <string name="workout_summary_title">Тренировка завершена 🎉</string>
+    <string name="workout_summary_duration">Длительность</string>
+    <string name="workout_summary_volume">Объём</string>
+    <string name="workout_summary_sets">Подходы</string>
+    <string name="workout_summary_exercises">Упражнения</string>
+    <string name="workout_summary_min_format">%1$d мин</string>
+    <string name="workout_summary_notes_placeholder">Заметки к тренировке…</string>
+    <string name="workout_summary_discard">Не сохранять</string>
+    <string name="workout_summary_save">Сохранить</string>
+    <string name="workout_pr_banner_format">🏆 Новый рекорд! %1$s — %2$s кг × %3$d</string>
+    <string name="workout_picker_title">Добавить упражнение</string>
+    <string name="workout_picker_search">Поиск упражнений…</string>
+    <string name="workout_filter_all">Все</string>
+    <string name="workout_filter_chest">Грудь</string>
+    <string name="workout_filter_back">Спина</string>
+    <string name="workout_filter_shoulders">Плечи</string>
+    <string name="workout_filter_arms">Руки</string>
+    <string name="workout_filter_legs">Ноги</string>
+    <string name="workout_filter_abs">Пресс</string>
+    <string name="workout_filter_cardio">Кардио</string>
+    <string name="workout_tab_title">Тренировки</string>
+    <string name="workout_history_title">История тренировок</string>
+    <string name="workout_history_empty">Пока нет записанных тренировок</string>
+    <string name="workout_history_start_first">Начать первую тренировку</string>
+    <string name="workout_history_tap_plus">или нажмите «+», чтобы записать тренировку</string>
+    <string name="workout_fab_add_cd">Добавить тренировку</string>
+    <string name="workout_history_chip_min">%1$d мин</string>
+    <string name="workout_history_pr_chip">🏆 Рекорд</string>
+    <string name="workout_history_more_format">%1$s, %2$s +ещё %3$d</string>
+    <string name="workout_detail_repeat">Повторить тренировку</string>
+    <string name="workout_detail_meta_format">%1$d мин · %2$s</string>
+    <string name="workout_detail_set_line">Подход %1$d: %2$s кг × %3$d %4$s</string>
+    <string name="workout_detail_set_line_bodyweight">Подход %1$d: %2$d повт. %3$s</string>
+    <string name="workout_detail_notes">Заметки</string>
+    <string name="workout_home_subtitle_template">Последняя: %1$s</string>
+
+    <!-- Готовые тренировки -->
+    <string name="workout_ready_section_title">Готовые тренировки</string>
+    <string name="preset_cat_chest">Грудь</string>
+    <string name="preset_cat_back">Спина</string>
+    <string name="preset_cat_legs">Ноги</string>
+    <string name="preset_cat_shoulders">Плечи</string>
+    <string name="preset_cat_arms">Руки</string>
+    <string name="preset_cat_full_body">Фулбади</string>
+    <string name="preset_diff_beginner">Начинающий</string>
+    <string name="preset_diff_intermediate">Средний</string>
+    <string name="preset_diff_advanced">Продвинутый</string>
+    <string name="preset_how_it_works">Как считается нагрузка</string>
+    <string name="preset_how_it_works_body">Оценка 1RM — по формуле Эпли. Рабочий вес в подходах — доля от 1RM для целевого числа повторов, округление до 2.5 кг. Если тест не указан, берутся веса из шаблона.</string>
+    <string name="preset_test_prompt">Сколько кг ты поднимаешь в тестовом подходе? Укажи вес и число повторений:</string>
+    <string name="preset_one_rm_approx">1RM ≈ %1$s кг</string>
+    <string name="preset_one_rm_unknown">1RM: введите тестовый вес или будут использованы веса из шаблона</string>
+    <string name="preset_preview_working">Рабочий вес: ~%1$s кг × %2$d повт. (целевая доля ~%3$d%% от 1RM)</string>
+    <string name="preset_bodyweight_note">Упражнение с весом тела — учитываются только повторения.</string>
+    <string name="preset_calculate_start">Рассчитать и начать</string>
+    <string name="preset_add_exercise_cd">Добавить упражнение</string>
+    <string name="preset_remove_line_cd">Удалить из плана</string>
+    <string name="preset_sets">Подходы</string>
+    <string name="preset_reps_per_set">Повт. в подходе</string>
+    <string name="preset_my_weight_kg">Мой вес (кг)</string>
+    <string name="preset_test_reps">Повт. тест</string>
+    <string name="preset_line_sets_reps">%1$d×%2$d</string>
+    <string name="preset_card_exercise_count">Упражнений: %1$d</string>
+    <string name="workout_progression_hint">Прогрессия: в следующий раз добавьте по +2.5 кг к рабочим весам в «%1$s», если все подходы выполнены уверенно.</string>
+</resources>
